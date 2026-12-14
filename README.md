@@ -11,9 +11,3 @@ infrastructure, and backend engineering.
 - [Personal Website](https://ethantanjw.com/)
 - [LinkedIn](https://linkedin.com/in/ethantanjw)
 - [Email](mailto:ethantanjw2@gmail.com)
-
-## 📈 GitHub Stats
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ethantanjw&show_icons=true&hide_border=true)](https://github.com/ethantanjw)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ethantanjw&layout=compact&hide_border=true)](https://github.com/ethantanjw)
