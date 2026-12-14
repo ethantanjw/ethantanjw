@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm [Ethan](https://ethantanjw.com/)!
 
-I'm a graduate of Carnegie Mellon University's School of
+I'm a recent graduate of Carnegie Mellon University's School of
 Computer Science, with a B.S. in Artificial Intelligence.
 
 My interests include distributed systems, machine learning
